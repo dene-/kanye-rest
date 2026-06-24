@@ -1,42 +1,16 @@
-# Nuxt 3 Minimal Starter
+# kanye-rest
 
-Look at the [nuxt 3 documentation](https://v3.nuxtjs.org) to learn more.
+Small Nuxt 3 demo that fetches quotes from the Kanye REST API.
 
-## Setup
-
-Make sure to install the dependencies:
+## Run
 
 ```bash
-# yarn
-yarn install
-
-# npm
 npm install
-
-# pnpm
-pnpm install --shamefully-hoist
-```
-
-## Development Server
-
-Start the development server on http://localhost:3000
-
-```bash
 npm run dev
 ```
 
-## Production
+The dev server runs on `http://localhost:3000`.
 
-Build the application for production:
+## Notes
 
-```bash
-npm run build
-```
-
-Locally preview production build:
-
-```bash
-npm run preview
-```
-
-Checkout the [deployment documentation](https://v3.nuxtjs.org/docs/deployment) for more information.
+This is an old demo app kept around as a snapshot, not a maintained package.
